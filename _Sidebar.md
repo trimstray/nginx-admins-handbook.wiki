@@ -13,9 +13,6 @@
 
 ## Chapters
 
-  * [Bonus Stuff](#bonus-stuff)
-  * [Books](#books)
-  * [External Resources](#external-resources)
   * [HTTP Basics](doc/HTTP_BASICS.md#http-basics)
   * [SSL/TLS Basics](doc/SSL_TLS_BASICS.md#ssltls-basics)
   * [NGINX Basics](doc/NGINX_BASICS.md#nginx-basics)
