@@ -8,6 +8,9 @@
   * [Before You Start](https://github.com/trimstray/nginx-admins-handbook#before-you-start)
   * [Contributing & Support](https://github.com/trimstray/nginx-admins-handbook#contributing--support)
   * [Checklist to rule them all](https://github.com/trimstray/nginx-admins-handbook#checklist-to-rule-them-all)
+  * [Bonus Stuff](#bonus-stuff)
+  * [Books](#books)
+  * [External Resources](#external-resources)
 
 ***
 
