@@ -1,7 +1,3 @@
-# HTTP Basics
-
-- **[⬆ Table of Contents - Main](../README.md#table-of-contents)**
-- **[⬆ Table of Contents - HTTP Basics](../README.md#toc-http-basics)**
   * [Features and architecture](#features-and-architecture)
   * [URI vs URL](#uri-vs-url)
   * [Request](#request)
