@@ -1,0 +1,1 @@
+**Nginx Admins Handbook** provides a high-level overview of the NGINX HTTP Server. It is not an official standard or handbook.
